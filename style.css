@@ -253,7 +253,7 @@ section{
 footer {
   margin: 1vw auto;
   position: relative;
-  display:block;
+  display:flex;
   border-radius:5vw;
   background-image: linear-gradient(to right,var(--primary-opacity),var(--secondary-opacity));
   color:var(--primary-color);
@@ -261,9 +261,7 @@ footer {
 }
 
 .copyright{
-  margin-top:2vw;
-  margin-bottom:0vw;
-  padding:1vw;
+  margin:2vw;
   color: var(--tertiary-color);
   font-family: var(--primary-font);
   text-align: center;
@@ -276,6 +274,21 @@ footer {
             color: var(--primary-color);
         }
     }
+}
+.badge-box{
+    width: fit-content;
+    align-items: center;
+    justify-content: center;
+    margin:auto 2vw;
+    display: block;
+
+}
+.badge{
+    height:4vw;
+}
+.contact-info{
+    display: block;
+    width:fit-content;
 }
 .socials {
  padding:0vw 0vw 0vw 1vw;
