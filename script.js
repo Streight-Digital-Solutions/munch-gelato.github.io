@@ -4,10 +4,9 @@ function playMusic(){
     audio.play();
 }
 
-// APPLY SOUND EFFECT TO ALL NAVIGATION LINKS
+// APPLY SOUND EFFECT TO ALL NAVIGATION LINKS ON HOVER
 var navitems = document.querySelectorAll("#nav-link");
 navitems.forEach((event) => event.addEventListener("mouseover", playMusic));
 
-// APPLY SOUND EFFECT TO ALL NAVIGATION LINKS
-var navitems = document.querySelectorAll("#nav-link");
+// APPLY SOUND EFFECT TO ALL NAVIGATION LINKS ON CLICK
 navitems.forEach((event) => event.addEventListener("click", playMusic));
