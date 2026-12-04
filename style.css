@@ -39,7 +39,17 @@ html,body{
         }
     }
 }
-
+.instagram-profile{
+    position: relative;
+    padding:2vw;
+    margin: 0 auto;
+    width:95%;
+    height:50vh;
+    border-radius: 5vw;
+    border: none;
+    background: none;
+   
+}
 .game-btn{
     position: fixed;
     top:1vw;
